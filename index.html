@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZHS-23, ZHS-42, ZHC-23 & ZHC-42-II MIL-DTL-18001L Marine Zinc Anode Gross-Weight & Crate Calculator</title>
+  <meta name="description" content="Direct foundry finished-assembly gross weights, fumigation-free crate schedules (<= 1,500 kg), and 10-48h gate delivery across 151 Chinese repair yards from Jiaozuo Huayu Magnesium Co., Ltd. (CathPro, Est. 2001, Procureship Supplier ID 99430).">
+  <link rel="canonical" href="https://dongdongddd2.github.io/zhs-23-zhs-42-zhc-42-mil-dtl-18001l-marine-zinc-anode-calculator/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ZHS-23, ZHS-42, ZHC-23 & ZHC-42-II MIL-DTL-18001L Marine Zinc Anode Gross-Weight & Crate Calculator", "applicationCategory": "EngineeringApplication", "operatingSystem": "All", "url": "https://dongdongddd2.github.io/zhs-23-zhs-42-zhc-42-mil-dtl-18001l-marine-zinc-anode-calculator/", "provider": {"@type": "Organization", "name": "Jiaozuo Huayu Magnesium Co., Ltd. (CathPro)", "url": "https://www.cathprocp.com", "email": "sales@cathprocp.com", "telephone": "+86-159-7878-1890"}}</script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #be185d;
+      --border: #cbd5e1;
+      --focus: #0b57d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+    main {
+      max-inline-size: 1080px;
+      margin-inline: auto;
+      padding: 1.15rem;
+    }
+    header, section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      margin-block-end: 1.15rem;
+    }
+    h1 { font-size: clamp(1.3rem, 2.5vw, 1.9rem); margin-block: 0 0.5rem; }
+    h2 { font-size: 1.15rem; margin-block: 0 0.75rem; }
+    .lead { color: var(--muted); margin-block: 0 0.75rem; }
+    .cta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-block-start: 0.75rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 48px;
+      padding: 0.65rem 1.05rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      font-size: 1rem;
+      max-inline-size: 100%;
+      text-align: center;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline { background: #fff; color: var(--ink); border-color: #64748b; }
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      --label-2: "Specification";
+      --label-3: "Finished Gross Mass";
+      --label-4: "Packing (<=1,500 kg)";
+      --label-5: "CathPro Role";
+    }
+    caption {
+      text-align: start;
+      font-weight: 600;
+      padding: 0.75rem;
+      background: #f1f5f9;
+    }
+    th, td {
+      text-align: start;
+      padding: 0.7rem 0.8rem;
+      border-block-end: 1px solid #e2e8f0;
+    }
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 1;
+      background: #f1f5f9;
+    }
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      background: #fff;
+      font-weight: 600;
+    }
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr { margin-block-end: 0.85rem; border: 1px solid var(--border); border-radius: 6px; }
+      tbody th { background: #f8fafc; }
+      td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 600; }
+      td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 600; }
+      td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 600; }
+      td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 600; }
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    label { font-weight: 600; }
+    input, select {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: 48px;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid #64748b;
+      border-radius: 8px;
+      inline-size: 100%;
+    }
+    input:focus-visible, select:focus-visible, .btn:focus-visible, .table-wrapper:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+    input:user-invalid { border-color: #dc2626; }
+    .result-box {
+      margin-block-start: 1rem;
+      padding: 1rem;
+      background: #fdf2f8;
+      border: 1px solid #fbcfe8;
+      border-radius: 8px;
+    }
+    .compliance {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MIL-DTL-18001L & ASTM B418 Type II Marine Zinc Anode Calculator (ZHS-23 / ZHS-42 / ZHC-23 / ZHC-42-II / ZN14-UBOLT)</h1>
+      <p class="lead">Direct foundry finished-assembly gross weights, fumigation-free crate schedules (<= 1,500 kg), and 10-48h gate delivery across 151 Chinese repair yards from Jiaozuo Huayu Magnesium Co., Ltd. (CathPro, Est. 2001, Procureship Supplier ID 99430).</p>
+      <div class="cta-bar">
+        <a class="btn btn-primary" href="https://wa.me/8615978781890">WhatsApp Foundry Desk (+86 159 7878 1890)</a>
+        <a class="btn btn-outline" href="mailto:sales@cathprocp.com">Email MTO: sales@cathprocp.com</a>
+        <a class="btn btn-outline" href="https://www.cathprocp.com/zinc-sacrificial-anodes.html">Official CathPro Spec</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Interactive Finished Gross-Weight, Crate (&lt;= 1,500 kg) &amp; Direct RFQ Builder</h2>
+      <form id="mto-form" aria-labelledby="calc-heading">
+        <div class="form-grid">
+          <div class="field">
+            <label for="sku-select">CathPro SKU / Model</label>
+            <select id="sku-select" name="sku">
+              <option value="ZHS-23" data-mass="10.5" data-crate="120">ZHS-23 (10.5 kg)</option><option value="ZHS-42" data-mass="19.1" data-crate="70" selected>ZHS-42 (19.1 kg)</option><option value="ZHC-23" data-mass="9.7" data-crate="130">ZHC-23 (9.7 kg)</option><option value="ZHC-42-II" data-mass="19.0" data-crate="70">ZHC-42-II (19.0 kg)</option><option value="ZN14-UBOLT" data-mass="14.5" data-crate="90">ZN14-UBOLT (14.5 kg)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="qty-input">Quantity (pcs / sets / bags) *</label>
+            <input id="qty-input" name="quantity" type="text" inputmode="numeric" pattern="[0-9]+" value="120" required enterkeyhint="done">
+          </div>
+          <div class="field">
+            <label for="port-input">Destination Port or Chinese Repair Yard</label>
+            <input id="port-input" name="destination" type="text" value="FOB Qingdao / Zhoushan Drydock" maxlength="120" enterkeyhint="done">
+          </div>
+        </div>
+        <div class="cta-bar">
+          <button type="submit" class="btn btn-primary">Calculate Gross Mass &amp; Build RFQ</button>
+          <a id="wa-rfq-link" class="btn btn-outline" href="https://wa.me/8615978781890">Send MTO via WhatsApp</a>
+          <a id="mail-rfq-link" class="btn btn-outline" href="mailto:sales@cathprocp.com">Send MTO via Email</a>
+        </div>
+      </form>
+      <div id="calc-output" class="result-box" role="status" aria-live="polite">
+        Select SKU and quantity to compute finished assembly gross mass and fumigation-free crate/pallet count (&lt;= 1,500 kg/unit).
+      </div>
+    </section>
+
+    <section aria-labelledby="spec-table-caption">
+      <div tabindex="0" role="region" aria-labelledby="spec-table-caption" class="table-wrapper">
+        <table>
+          <caption id="spec-table-caption">Verified Finished-Assembly Gross Weights &amp; Export Crate Schedule</caption>
+          <thead>
+            <tr>
+              <th scope="col">CathPro SKU</th>
+              <th scope="col">Specification &amp; Application</th>
+              <th scope="col">Finished Gross Mass</th>
+              <th scope="col">Packing (&lt;= 1,500 kg)</th>
+              <th scope="col">CathPro Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">ZHS-23</th><td>Weld-On Commercial Hull, Bilge Keel & Rudder Zinc (MIL-DTL-18001L / Type II)</td><td>10.5 kg</td><td>120 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">ZHS-42</th><td>Heavy Weld-On Stern Frame, Propeller Skeg & Rudder Horn Zinc</td><td>19.1 kg</td><td>70 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">ZHC-23</th><td>Countersunk Bolt-On Bow Thruster Tunnel & Stabilizer Fin Type II Zinc</td><td>9.7 kg</td><td>130 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">ZHC-42-II</th><td>Heavy Countersunk Bolt-On Azimuth Pod & High-Strength 690 MPa Hub Type II Zinc</td><td>19.0 kg</td><td>70 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">ZN14-UBOLT</th><td>No-Hot-Work Spark-Safe Tanker Water-Ballast Bulb-Flat Clamp Type II Zinc</td><td>14.5 kg</td><td>90 sets / crate</td><td>Manufacturer</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="compliance">
+      <h2>Export &amp; Classification Compliance Scope</h2>
+      <ul>
+        <li><strong>Finished Gross Weights Only:</strong> All published masses represent finished assembly gross weights only (zero split net/insert figures).</li>
+        <li><strong>DNV Alloy Approval Scope:</strong> DNV Type Approval Certificate TAS0000505 covers CathPro HYAL Al-Zn-In sacrificial-anode alloy material only; finished anode geometry, core weldment, and installation are assessed separately per project ITP, EN 10204 3.1 Spark OES per heat, and 1/2, 1/3, 1/4 destructive cross-sectioning.</li>
+        <li><strong>US Magnesium Customs Notice:</strong> All magnesium anodes sold to the United States are quoted strictly FOB Qingdao or EXW Jiaozuo only, with all US AD/CVD duties and tariffs for the importer of record's account.</li>
+        <li><strong>Co-Loaded ICCP Boundary:</strong> Outsourced ICCP hardware (MMO titanium ribbon/tubular anodes, HSCI canisters, rectifiers, dry-shipped reference electrodes, and non-ATEX IP66 monitoring posts) is consolidated under <strong>Role: Supplier</strong> (supplied and documented by CathPro). Exothermic weld powder is EXW Jiaozuo / FCA domestic DG warehouse only.</li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const form = document.getElementById("mto-form");
+      const sel = document.getElementById("sku-select");
+      const qtyInp = document.getElementById("qty-input");
+      const portInp = document.getElementById("port-input");
+      const outBox = document.getElementById("calc-output");
+      const waLink = document.getElementById("wa-rfq-link");
+      const mailLink = document.getElementById("mail-rfq-link");
+
+      qtyInp.addEventListener("input", () => qtyInp.setCustomValidity(""));
+      qtyInp.addEventListener("invalid", () => qtyInp.setCustomValidity("Please enter a whole-number quantity."));
+
+      function compute() {
+        const opt = sel.options[sel.selectedIndex];
+        const unitMass = parseFloat(opt.dataset.mass || "19.1");
+        const perCrate = parseInt(opt.dataset.crate || "70", 10);
+        const qty = Math.max(1, parseInt(qtyInp.value || "1", 10) || 1);
+        const dest = (portInp.value || "FOB Qingdao").trim();
+        const totalKg = (unitMass * qty).toFixed(1);
+        const crates = Math.max(1, Math.ceil(qty / perCrate));
+        const sku = opt.value;
+        const summary = "SKU: " + sku + " | Qty: " + qty + " | Finished Gross Weight: " + totalKg + " kg | Export Crates/Pallets (<=1,500 kg): " + crates + " | Delivery: " + dest;
+        outBox.textContent = summary;
+        const msg = "Hello CathPro Foundry, please quote " + summary + " (Ref: " + location.pathname + ")";
+        waLink.href = "https://wa.me/8615978781890?text=" + encodeURIComponent(msg);
+        mailLink.href = "mailto:sales@cathprocp.com?subject=" + encodeURIComponent("CathPro MTO RFQ - " + sku + " x " + qty) + "&body=" + encodeURIComponent(msg);
+      }
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!form.reportValidity()) return;
+        compute();
+      });
+      compute();
+    })();
+  </script>
+</body>
+</html>
